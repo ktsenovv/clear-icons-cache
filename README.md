@@ -5,7 +5,7 @@
 
 <h1>:page_facing_up: Description <a href="#-clear-icons-cache" title="Go to Navigation">[↑]</a></h1>
 
-* This is a simple application for windows, which allows you to clear icon cache with just one click.
+* A portable Windows application that clears the icon cache with just one click.
 
 * File Explorer will be restarted and application will return you to the directory where it is located.
 
